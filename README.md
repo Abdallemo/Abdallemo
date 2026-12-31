@@ -34,6 +34,15 @@
 **Tech:** `Go` `TypeScript` `PostgreSQL` `pgvector` `LLMs (RAG)` `AWS S3` `Docker` </br>
 **Key Features:** Custom RAG-based AI tutor for automated student assistance, robust RBAC (Admin, Trainer, Trainee), full assessment engine (quizzes, assignments, question banks), and real-time competency analytics.
 
+### **[recall: Terminal Memory for System Setup](https://github.com/abdallemo/recall)**
+> Terminal app that saves the commands, files and notes behind system fixes, so they can be searched and repeated months later.
+
+**Tech:** `Go` `Bubble Tea` `Lip Gloss` `fzf` `Git` `GitHub Actions`
+**Key Features:**
+- **Interactive TUI and CLI:** Built a keyboard-driven interface with embedded fuzzy search over zsh, bash, fish and PowerShell history, with every action also available as flags for scripts and AI assistants.
+- **Git Sync and Recovery:** Stored entries as plain Markdown with optional git sync, retry after offline failures, and restore from the system trash or git history.
+- **Cross-Platform Distribution:** Automated tested releases for Linux, macOS and Windows with checksum-verified one-line installers.
+
 ###  **[Go-route-gen - End-to-end type-safe routing](https://github.com/Abdallemo/go-route-gen)** 
 > End-to-end type-safe routing for Go 1.22+ and TypeScript. Generate strict, tRPC-style frontend clients directly from standard net/http handlers.
 
